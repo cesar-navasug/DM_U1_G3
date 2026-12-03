@@ -34,6 +34,7 @@ Este repositorio contiene el desarrollo integral del proyecto de Analítica de D
 ├── dataset_riesgo_quiebre_g3.xlsx                                   # Dataset sintético en formato Excel
 ├── Analítica supervisada-no supervisada con Spark (Grupo G3).pdf                         # Documentación técnica y auditoría completa
 ├── Articulo_Corto_G3_Riesgo_Quiebre_Stock_Spark.pdf                 # Artículo científico corto (formato académico)
+├── DM_U1_GrupoG3_Transcripcion.pdf                                  #Transcripción de la sustentación - Video link
 └── README.md                                                        # Documentación principal del repositorio
 ```
 
