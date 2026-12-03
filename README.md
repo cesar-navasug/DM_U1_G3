@@ -1,4 +1,4 @@
-# 📦 Predicción de Riesgo de Quiebre de Stock y Valoración Económica de Inventarios con Apache Spark MLlib
+# Predicción de Riesgo de Quiebre de Stock y Valoración Económica de Inventarios con Apache Spark MLlib
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-MLlib-E25A1C?logo=apachespark&logoColor=white)
@@ -13,7 +13,7 @@
 
 ---
 
-## 📋 Descripción del Proyecto
+## Descripción del Proyecto
 
 Este repositorio contiene el desarrollo integral del proyecto de Analítica de Datos Masivos enfocado en la **gestión preventiva de inventarios en una cadena minorista y de distribución multisede**. El proyecto se divide en dos grandes etapas ejecutadas en **Apache Spark MLlib**:
 
@@ -29,17 +29,17 @@ Este repositorio contiene el desarrollo integral del proyecto de Analítica de D
 ## 📂 Estructura del Repositorio
 
 ```text
-├── 📓 Analítica supervisada-no supervisada con Spark (Grupo G3).ipynb  # Cuaderno principal (Bloque 1 y Bloque 2)
-├── 📊 dataset_riesgo_quiebre_g3.csv                                    # Dataset sintético generado (12,144 filas × 58 cols)
-├── 📊 dataset_riesgo_quiebre_g3.xlsx                                   # Dataset sintético en formato Excel
-├── 📄 Protocolo_G3_Riesgo_Quiebre_Stock_UG.pdf                         # Documentación técnica y auditoría completa
-├── 📄 Articulo_Corto_G3_Riesgo_Quiebre_Stock_Spark.pdf                 # Artículo científico corto (formato académico)
-└── 📖 README.md                                                        # Documentación principal del repositorio
+├── Analítica supervisada-no supervisada con Spark (Grupo G3).ipynb  # Cuaderno principal (Bloque 1 y Bloque 2)
+├── dataset_riesgo_quiebre_g3.csv                                    # Dataset sintético generado (12,144 filas × 58 cols)
+├── dataset_riesgo_quiebre_g3.xlsx                                   # Dataset sintético en formato Excel
+├── Analítica supervisada-no supervisada con Spark (Grupo G3).pdf                         # Documentación técnica y auditoría completa
+├── Articulo_Corto_G3_Riesgo_Quiebre_Stock_Spark.pdf                 # Artículo científico corto (formato académico)
+└── README.md                                                        # Documentación principal del repositorio
 ```
 
 ---
 
-## 🧬 Arquitectura del Dataset Sintético (`SEED = 33`)
+## Arquitectura del Dataset Sintético (`SEED = 33`)
 
 Para evitar cualquier circularidad o fuga temporal de datos, todas las variables explicativas se simulan estrictamente en la ventana observable $[t-28, t]$, mientras que la etiqueta objetivo `quiebre_stock` se obtiene simulando el balance físico diario neto en el horizonte futuro $[t+1, t+7]$.
 
@@ -66,7 +66,7 @@ Para evitar cualquier circularidad o fuga temporal de datos, todas las variables
 
 ---
 
-## 📊 Resultados Principales en Apache Spark MLlib
+## Resultados Principales en Apache Spark MLlib
 
 ### 1. Segmentación No Supervisada (`K-Means` + `PCA`)
 Evaluado para $k \in \{2, 3, 4, 5, 6\}$ mediante el coeficiente de silueta (*Squared Euclidean*), obteniendo el óptimo en **$k = 2$ (`Silhouette = 0.7286`)**:
@@ -109,7 +109,7 @@ Predicción del capital económico almacenado por combinación $(\text{SKU}, \te
 
 ---
 
-## 🚀 Cómo Ejecutar el Proyecto
+## Cómo Ejecutar el Proyecto
 
 ### Opción 1: Google Colab (Recomendado)
 1. Abre el cuaderno `.ipynb` en [Google Colab](https://colab.research.google.com/).
@@ -132,7 +132,7 @@ Predicción del capital económico almacenado por combinación $(\text{SKU}, \te
 
 ---
 
-## 📚 Referencias Principales
+## Referencias Principales
 
 * Apache Spark. (2024). *MLlib: Main Guide*. https://spark.apache.org/docs/latest/ml-guide.html
 * Destro, I. R., Staudt, F. H., Somensi, K., & Taboada Rodriguez, C. M. (2023). *The impacts of inventory record inaccuracy and cycle counting on distribution center performance*. Production, 33, e20220077. https://doi.org/10.1590/0103-6513.20220077
